@@ -51,7 +51,15 @@ I'm **Tshephang Makgaloa**, a Computer Science student based in South Africa wit
 ---
 
 ## 📂 Featured Projects
+### 🍖 Event Planner RAG Bot
 
+An AI-powered document assistant that allows users to upload event plans (like a Braai shopping list) and ask questions about costs, quantities, and supplies. The bot uses Retrieval-Augmented Generation (RAG) to provide grounded answers with direct citations to the original text, reducing AI hallucinations.
+
+[View Project](https://github.com/mastersflash19/AI-BUILDER)
+
+Technologies: Python, Streamlit, ChromaDB, Groq API, Llama 3
+
+---
 ### 🎮 Flappy Bird 2.0
 Classic Flappy Bird game built with **Java Swing** and **AWT**. Features include a medal system, keyboard controls, and background music.
 
